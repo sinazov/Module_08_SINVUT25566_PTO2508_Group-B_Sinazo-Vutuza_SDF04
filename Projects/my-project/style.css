@@ -1,0 +1,168 @@
+.site-footer {
+  background-color: #5f9489;
+  color: #2e3d39;
+  padding: 60px 80px 40px;
+  margin-top: 60px;
+  font-size: 1.5rem;
+  font-family: sans-serif;
+}
+
+
+/* Newsletter Section */
+.newsletter {
+  flex: 1 1 40%;
+  text-align: left;
+
+}
+
+.newsletter h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #2e3d39;
+  font-weight: 200;
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+}
+
+.newsletter-form input {
+  width: 300px;
+  padding: 10px 12px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.newsletter-form button {
+  background-color: #d66544;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.newsletter-form button:hover {
+  background-color: #b54d33;
+}
+
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-content div {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-about h3,
+.footer-links h4,
+.footer-tech h4 {
+  margin-bottom: 10px;
+  color: black;
+  
+}
+
+.footer-links ul,
+.footer-tech ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li,
+.footer-tech li {
+  margin-bottom: 8px;
+}
+
+.footer-links a,
+.footer-tech a {
+  color: black;
+  text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-tech a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom hr {
+  border: none;
+  border-top: 1.5px solid #b66544;
+  margin-bottom: 15px;
+}
+
+.footer-bottom img {
+  height: 25px;
+  width: auto;
+  margin: 15px 0;
+}
+
+/*Media Queries*/
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+    margin: 0 0 10px;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+}
+
+
+@media (max-width: 375px) {
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .newsletter h3 {
+    font-size: 14px;
+  }
+
+  .newsletter-form input,
+  .newsletter-form button {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .links-group h4 {
+    font-size: 13px;
+  }
+
+  .links-group a {
+    font-size: 13px;
+  }
+
+  .brand {
+    font-size: 14px;
+  }
+}
+
